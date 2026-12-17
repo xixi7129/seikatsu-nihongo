@@ -1,0 +1,10 @@
+Japanese learning audio was synthesized from original project dialogue with VOICEVOX Nemo.
+
+The clips may be used under the VOICEVOX Nemo voice terms, which require the
+credit “VOICEVOX Nemo” and prohibit use for machine learning. Any onward
+permission to use the clips must require compliance with these conditions.
+
+Voice terms: https://voicevox.hiroshiba.jp/nemo/term/
+Engine terms: https://github.com/VOICEVOX/voicevox_resource/blob/main/voicevox_nemo/engine/README.md
+
+The source-code license does not license these audio files.
